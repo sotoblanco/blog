@@ -6,7 +6,7 @@ description: Pastor Soto is a physician turned data engineer building production
 
 <div class="home-container">
   <div class="profile-section">
-    <img src="images/profile_pic.png" alt="Pastor Soto" class="profile-image">
+    <img src="images/profile-160.webp" alt="Pastor Soto" class="profile-image" width="80" height="80" fetchpriority="high">
   </div>
   <div class="content-section">
     <h1>Pastor Soto</h1>
@@ -75,8 +75,7 @@ description: Pastor Soto is a physician turned data engineer building production
 <style>
 .home-container { display: flex; flex-direction: column; gap: 1rem; margin: 0 auto 3rem; }
 .profile-section { margin-bottom: 1rem; }
-.profile-image { width: 80px; height: 80px; border-radius: 50%; object-fit: cover; filter: grayscale(100%); transition: filter 0.3s ease; }
-.profile-image:hover { filter: grayscale(0%); }
+.profile-image { width: 80px; height: 80px; border-radius: 12px; object-fit: cover; }
 .content-section h1 { font-size: 2.2rem; line-height: 1.1; margin-bottom: 0.5rem; }
 .tagline { font-family: var(--font-mono); font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1.5rem; }
 .intro-text { font-size: 1.1rem; color: var(--text); max-width: 650px; }
