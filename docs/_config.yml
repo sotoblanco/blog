@@ -35,6 +35,45 @@ defaults:
       layout: "default"
 
 external_posts:
+  - title: "Healthcare data modeling"
+    date: 2026-11-16
+    external_url: "https://pastorsoto.substack.com/p/healthcare-data-modeling"
+  - title: "Learning Data Modeling in the Age of AI"
+    date: 2026-11-01
+    external_url: "https://pastorsoto.substack.com/p/learning-data-modeling-in-the-age"
+  - title: "Data Modeling as the Foundation for Scalable Growth"
+    date: 2026-08-24
+    external_url: "https://pastorsoto.substack.com/p/data-modeling-as-the-foundation-for"
+  - title: "How to Trust AI Code Without Actually Reading It"
+    date: 2026-08-02
+    external_url: "https://pastorsoto.substack.com/p/how-to-trust-ai-code-without-actually"
+  - title: "How Metadata Protects Your Business (and mind) from Future Lawsuits"
+    date: 2026-07-25
+    external_url: "https://pastorsoto.substack.com/p/how-metadata-protects-your-business"
+  - title: "Metadata management for AI"
+    date: 2026-05-23
+    external_url: "https://pastorsoto.substack.com/p/metadata-management-for-ai"
+  - title: "Why Scaling Data Fails Without a Metadata Catalog"
+    date: 2026-04-27
+    external_url: "https://pastorsoto.substack.com/p/why-scaling-data-fails-without-a"
+  - title: "Event-driven architecture is all you need"
+    date: 2026-04-11
+    external_url: "https://pastorsoto.substack.com/p/event-driven-architecture-is-all"
+  - title: "What I Learned After 3 Years of Mentoring at Code in Place"
+    date: 2026-03-21
+    external_url: "https://pastorsoto.substack.com/p/what-i-learned-after-3-years-of-mentoring"
+  - title: "Why every ML engineer needs data engineering skills"
+    date: 2026-03-20
+    external_url: "https://pastorsoto.substack.com/p/why-every-ml-engineer-needs-data"
+  - title: "AI Research Roadmap"
+    date: 2025-12-28
+    external_url: "https://pastorsoto.substack.com/p/ai-research-roadmap"
+  - title: "5 Books to start an AI Business in 2026"
+    date: 2025-12-19
+    external_url: "https://pastorsoto.substack.com/p/5-books-to-start-an-ai-business-in"
+  - title: "The Subtle Art of Answering The Hardest Business Questions with Metadata"
+    date: 2025-10-23
+    external_url: "https://pastorsoto.substack.com/p/the-subtle-art-of-answering-hard"
   - title: "The unfair advantage of metadata strategy in business"
     date: 2025-10-04
     external_url: "https://pastorsoto.substack.com/p/the-unfair-advantage-of-metadata?r=1nw8wu"

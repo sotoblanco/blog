@@ -10,6 +10,8 @@ Writing on production data systems, healthcare data, and AI engineering. Most pi
 
 ## Start here
 
+- [Healthcare data modeling](https://pastorsoto.substack.com/p/healthcare-data-modeling)
+- [Learning Data Modeling in the Age of AI](https://pastorsoto.substack.com/p/learning-data-modeling-in-the-age)
 - [Metadata is all you need](https://pastorsoto.substack.com/p/metadata-is-all-you-need)
 - [The unfair advantage of metadata strategy in business](https://pastorsoto.substack.com/p/the-unfair-advantage-of-metadata)
 - [AI in Healthcare? Where and how?](https://pastorsoto.substack.com/p/ai-in-healthcare-where-and-how)

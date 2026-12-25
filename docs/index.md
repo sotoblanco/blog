@@ -29,6 +29,8 @@ description: Pastor Soto is a physician turned data engineer building production
   <h2>Start here</h2>
   <ul class="proof-list">
     <li><a href="https://www.youtube.com/watch?v=5km62e4nDaw&t" target="_blank" rel="noopener">Podcast — From Medicine to Machine Learning: How Public Learning Turned into a Career</a> <span class="muted">(61 min)</span></li>
+    <li><a href="https://pastorsoto.substack.com/p/healthcare-data-modeling" target="_blank" rel="noopener">Healthcare data modeling</a></li>
+    <li><a href="https://pastorsoto.substack.com/p/learning-data-modeling-in-the-age" target="_blank" rel="noopener">Learning Data Modeling in the Age of AI</a></li>
     <li><a href="https://pastorsoto.substack.com/p/metadata-is-all-you-need" target="_blank" rel="noopener">Metadata is all you need</a></li>
     <li><a href="https://pastorsoto.substack.com/p/the-unfair-advantage-of-metadata" target="_blank" rel="noopener">The unfair advantage of metadata strategy in business</a></li>
     <li><a href="https://pastorsoto.substack.com/p/ai-in-healthcare-where-and-how" target="_blank" rel="noopener">AI in Healthcare? Where and how?</a></li>
