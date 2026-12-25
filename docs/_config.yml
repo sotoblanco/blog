@@ -1,5 +1,6 @@
-title: Medical AI Builder
-description: Bridging Medicine & AI from First Principles
+title: Pastor Soto — Data Engineer
+description: Pastor Soto is a physician turned data engineer building production data systems and event pipelines, writing about healthcare data and learning in public.
+author: Pastor Soto
 url: "https://sotoblanco.github.io"
 baseurl: "/blog"
 
@@ -9,14 +10,10 @@ plugins:
   - jekyll-feed
   - jekyll-sitemap
 
-# Theme settings
 theme: minima
-
-# Markdown settings - Keep kramdown for non-Quarto files
 markdown: kramdown
 highlighter: rouge
 
-# Collections configuration
 collections:
   notes:
     output: true
@@ -25,7 +22,6 @@ collections:
     output: true
     permalink: /:collection/:year/:month/:day/:title/
 
-# Default front matter
 defaults:
   - scope:
       path: ""
@@ -38,105 +34,76 @@ defaults:
     values:
       layout: "default"
 
-# External posts configuration
 external_posts:
-
   - title: "The unfair advantage of metadata strategy in business"
     date: 2025-10-04
     external_url: "https://pastorsoto.substack.com/p/the-unfair-advantage-of-metadata?r=1nw8wu"
-
   - title: "Metadata is all you need"
     date: 2025-09-21
     external_url: "https://pastorsoto.substack.com/p/metadata-is-all-you-need?r=1nw8wu"
-
   - title: "How GPT-OSS/Qwen3 see the world?"
     date: 2025-09-16
     external_url: "https://pastorsoto.substack.com/p/how-gpt-ossqwen3-see-the-world?r=1nw8wu"
-
   - title: "How to succeed in AI integration for your business?"
     date: 2025-09-07
     external_url: "https://pastorsoto.substack.com/p/how-to-succeed-in-ai-integration"
-
   - title: "AI in Healthcare? Where and how?"
     date: 2025-08-25
     external_url: "https://pastorsoto.substack.com/p/ai-in-healthcare-where-and-how"
-
   - title: "Episode 7 – AI Evaluation-Driven Development in the Wild: Road to Anfield"
     date: 2025-08-03
     external_url: "https://pastorsoto.substack.com/p/episode-7-ai-evaluation-driven-development"
-
+  - title: "A Roadmap for ML Interview preparation"
+    date: 2025-04-26
+    external_url: "https://pastorsoto.substack.com/p/a-roadmap-for-ml-interview-preparation"
   - title: "Episode 6: Chapter 3 AI Engineering - The Algorithmic Advantage"
     date: 2025-03-23
     external_url: "https://pastorsoto.substack.com/p/episode-6-chapter-3-ai-engineering"
-
   - title: "Episode 5: The Evaluation Gambit"
     date: 2025-03-01
     external_url: "https://pastorsoto.substack.com/p/episode-5-the-evaluation-gambit"
-
   - title: "Episode 4: Beyond the Pitch: Crafting and Evaluating AI Solutions for Liverpool FC"
     date: 2025-02-01
     external_url: "https://pastorsoto.substack.com/p/beyond-the-pitch-crafting-and-evaluating"
-
   - title: "Episode 3: AI Engineering Chapter 2 - Theory vs Practice"
     date: 2025-01-25
     external_url: "https://pastorsoto.substack.com/p/ai-engineering-chapter-2-theory-vs"
-
   - title: "Episode 2: Let's meet - AI Engineering Chapter 1"
     date: 2025-01-12
     external_url: "https://pastorsoto.substack.com/p/lets-meet-ai-engineering-chapter"
-
   - title: "Episode 1: Kicking Off Our AI Engineering Journey with Liverpool FC"
     date: 2025-01-04
     external_url: "https://pastorsoto.substack.com/p/week-1-kicking-off-our-ai-engineering"
-
   - title: "My AI Engineering Curriculum for 2025"
     date: 2024-12-31
     external_url: "https://pastorsoto.substack.com/p/my-ai-engineering-curriculum-for"
 
-  - title: "A Roadmap for ML Interview preparation"
-    date: 2025-04-26
-    external_url: "https://pastorsoto.substack.com/p/a-roadmap-for-ml-interview-preparation"
-
-# External notes configuration
 external_notes:
-
-  - title: "Supervised Fine-Tunning Qwen3"
+  - title: "Supervised Fine-Tuning Qwen3"
     category: "AI Research"
     external_url: "https://www.kaggle.com/code/pastorsoto/supervised-fine-tunning-qwen3"
-
   - title: "Transformer Anatomy guide"
     category: "AI Research"
     external_url: "https://www.kaggle.com/code/pastorsoto/transformer-anatomy-guide"
-
   - title: "Llama 3.2 Local set-up notebook"
     category: "AI Engineering"
     external_url: "https://www.kaggle.com/code/pastorsoto/llama-3-2-tutorial"
-  
   - title: "AWS Dynamo DB"
     category: "Data Engineering"
     external_url: "https://www.kaggle.com/code/pastorsoto/aws-dynamodb-football-data"
-
   - title: "FastAI Brain Tumor classification"
     category: "ML Engineering"
     external_url: "https://www.kaggle.com/code/pastorsoto/fastai-brain-tumor-mri"
-
   - title: "Pneumonia detection TensorFlow"
     category: "ML Engineering"
     external_url: "https://www.kaggle.com/code/pastorsoto/pneumonia-classification-tensorflow"
-
   - title: "Two-Way ANOVA"
     category: "Statistics"
     external_url: "https://www.kaggle.com/code/pastorsoto/two-way-anova-tutorial"
 
-
-
-# Exclude files from processing
 exclude:
   - README.md
   - Gemfile
   - Gemfile.lock
   - node_modules
   - vendor
-  - _quarto_source/
-  - _quarto.yml
-  - quarto-jekyll-template.html
