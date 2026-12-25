@@ -45,24 +45,9 @@ Testimonials from my work on Upwork:
 
 15–30 minute meetings available.
 
-<div class="consultation-section" style="text-align:center;">
-  <link href="https://calendar.google.com/calendar/scheduling-button-script.css" rel="stylesheet">
-  <script src="https://calendar.google.com/calendar/scheduling-button-script.js" async></script>
-  <script>
-  (function() {
-      var target = document.currentScript;
-      window.addEventListener('load', function() {
-      calendar.schedulingButton.load({
-          url: 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ1P3R7cPyhp3t2X3ySB0P99XaUGD4NhXQkwGEQ-9VRW_9Ouew3j3AkVwRpOdLYSwxEYlgOnHBaR?gv=true',
-          color: '#616161',
-          label: 'Book an appointment',
-          target,
-      });
-      });
-  })();
-  </script>
-  <noscript><p><a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1P3R7cPyhp3t2X3ySB0P99XaUGD4NhXQkwGEQ-9VRW_9Ouew3j3AkVwRpOdLYSwxEYlgOnHBaR?gv=true" target="_blank" rel="noopener">Book an appointment</a></p></noscript>
-</div>
+<p style="text-align:center; margin: 2rem 0;">
+  <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1P3R7cPyhp3t2X3ySB0P99XaUGD4NhXQkwGEQ-9VRW_9Ouew3j3AkVwRpOdLYSwxEYlgOnHBaR?gv=true" target="_blank" rel="noopener" style="display:inline-block; background:var(--accent); color:#fff; padding:0.7rem 1.6rem; border-radius:8px; text-decoration:none; font-weight:600;">Book an appointment</a>
+</p>
 
 <style>
 table { width: 100%; border-collapse: collapse; margin-bottom: 2rem; }
